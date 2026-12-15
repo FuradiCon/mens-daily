@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-13T06:35:14Z",
-  "last_error": "HTTPError: 404 Client Error: Not Found for url: https://furadi.goatcounter.com/api/v0/stats/total?start=2026-12-01&end=2026-12-16",
+  "fetched_at": "2026-12-15T07:48:25Z",
+  "last_error": null,
   "days": [
     {
       "d": "2026-07-14",
@@ -612,6 +612,14 @@
     },
     {
       "d": "2026-12-13",
+      "views": 0
+    },
+    {
+      "d": "2026-12-14",
+      "views": 0
+    },
+    {
+      "d": "2026-12-15",
       "views": 0
     }
   ]
